@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/img/hypnos-lockup-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/img/hypnos-lockup-light.svg" />
-  <img alt="Hypnos" src="./assets/img/hypnos-lockup-dark.svg" width="220" />
-</picture>
+![Hypnos Logo and Wordmark](./assets/img/hypnos_lockup.svg)
 
 # Hypnos Roadmap
 
@@ -12,11 +8,11 @@ Public roadmap and feature requests for **[Hypnos](https://hypnos.id)**
 
 ## How the board works
 
-- **In review** — New suggestions awaiting internal review.
-- **Planned** — Accepted and queued for a future release.
-- **In progress** — Actively being built.
-- **Done** — Shipped and live.
-- **Rejected** — Reviewed and not planned for now.
+- **In review**: New suggestions awaiting internal review.
+- **Planned**: Accepted and queued for a future release.
+- **In progress**: Actively being built.
+- **Done**: Shipped and live.
+- **Rejected**: Reviewed and not planned for now.
 
 ## Suggest or vote on features
 
