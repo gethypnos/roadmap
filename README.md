@@ -1,6 +1,12 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/img/hypnos-lockup-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/img/hypnos-lockup-light.svg" />
+  <img alt="Hypnos" src="./assets/img/hypnos-lockup-dark.svg" width="220" />
+</picture>
+
 # Hypnos Roadmap
 
-Public roadmap and feature requests for **[Hypnos](https://hypnos.id)** — serverless, scale-to-zero Minecraft server hosting.
+Public roadmap and feature requests for **[Hypnos](https://hypnos.id)**
 
 **[View the live Roadmap Board →](https://github.com/orgs/gethypnos/projects/1/views/2)**
 
